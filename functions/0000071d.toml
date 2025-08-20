@@ -1,0 +1,12 @@
+last_change = 2025-08-20T21:27:33.814324Z
+addr = 0x71d
+size = 0xb8
+name = "super_main"
+artifact_type = "Function"
+
+[header]
+last_change = 2025-08-20T21:27:33.814324Z
+name = "super_main"
+addr = 0x71d
+
+[header.args]
