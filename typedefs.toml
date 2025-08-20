@@ -1,0 +1,4 @@
+[gcc_va_list]
+last_change = 2025-08-20T21:27:22.834976Z
+name = "gcc_va_list"
+type = "__va_list_tag[1]"
